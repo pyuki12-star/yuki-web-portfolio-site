@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML・CSS・JavaScript・WordPressを学びながら制作したWebサイトやミニアプリを紹介する、YUKIのWeb制作学習ポートフォリオです。">
+  <meta name="theme-color" content="#dff1ff">
+  <title>YUKI WEB PORTFOLIO | Web制作学習ポートフォリオ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="header__inner container">
+      <a class="logo" href="#top" aria-label="ページ上部へ移動">
+        <span class="logo__mark">Y</span>
+        <span class="logo__text">YUKI PORTFOLIO</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="global-nav" aria-label="メインナビゲーション">
+        <ul class="nav__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#goal">Goal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__decor hero__decor--one" aria-hidden="true"></div>
+      <div class="hero__decor hero__decor--two" aria-hidden="true"></div>
+
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Web制作を学習中のポートフォリオ</p>
+          <h1 class="hero__title" id="typing-title" aria-label="YUKI WEB PORTFOLIO"></h1>
+          <p class="hero__lead">
+            HTML・CSS・JavaScript・WordPressを学びながら、<br class="pc-only">
+            Webサイトやミニアプリを制作しています。これまでの学習内容と制作作品を紹介します。
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#works">作品を見る</a>
+            <a class="button button--secondary" href="#journey">学習の歩み</a>
+          </div>
+        </div>
+
+        <div class="hero__panel" aria-label="現在学習している技術">
+          <p class="hero__panel-label">CURRENTLY LEARNING</p>
+          <ul class="hero__tech-list">
+            <li><span>01</span>HTML / CSS</li>
+            <li><span>02</span>JavaScript</li>
+            <li><span>03</span>WordPress</li>
+          </ul>
+        </div>
+      </div>
+
+      <a class="scroll-guide" href="#about" aria-label="自己紹介へ移動">
+        <span>SCROLL</span>
+        <span class="scroll-guide__line"></span>
+      </a>
+    </section>
+
+    <section class="section section--white" id="about">
+      <div class="container section__inner reveal">
+        <div class="section-heading">
+          <p class="section-heading__en">ABOUT</p>
+          <h2 class="section-heading__ja">私について</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-card__icon" aria-hidden="true">Y</div>
+            <div>
+              <p class="about-card__name">YUKI</p>
+              <p class="about-card__role">Web制作学習中</p>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <p>
+              未経験からWeb制作の学習を始め、HTML・CSSを中心に、JavaScriptとWordPressも学んでいます。
+              画面幅に合わせて見やすく表示できるよう、レスポンシブ対応を意識したサイト制作に取り組んでいます。
+            </p>
+            <p>
+              制作時はChrome DevToolsやPlaywright MCPを使い、PCとスマートフォンでの表示を確認しています。
+              AIはコード作成、エラー調査、改善提案に活用しつつ、生成されたコードも内容を確認しながら使用しています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container reveal">
+        <div class="section-heading section-heading--center">
+          <p class="section-heading__en">SKILLS</p>
+          <h2 class="section-heading__ja">学習している技術</h2>
+          <p class="section-heading__text">現在学習している技術と、制作・確認で使用している環境です。</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <p class="skill-card__number">01</p>
+            <h3>HTML</h3>
+            <p>基本構造、セマンティックなマークアップ、フォームやリストの実装。</p>
+          </article>
+          <article class="skill-card">
+            <p class="skill-card__number">02</p>
+            <h3>CSS</h3>
+            <p>Flexbox、レスポンシブ対応、疑似クラス・疑似要素、アニメーション、object-fit、メディアクエリ。</p>
+          </article>
+          <article class="skill-card">
+            <p class="skill-card__number">03</p>
+            <h3>JavaScript</h3>
+            <p>DOM操作、イベント処理、配列操作、localStorage、絞り込み、モーダル、ハンバーガーメニュー。</p>
+          </article>
+          <article class="skill-card">
+            <p class="skill-card__number">04</p>
+            <h3>WordPress</h3>
+            <p>固定ページや投稿の編集、テーマファイルの調整、セラピスト一覧や詳細ページの制作、レスポンシブ対応。</p>
+          </article>
+          <article class="skill-card">
+            <p class="skill-card__number">05</p>
+            <h3>Tools</h3>
+            <p>VS Code、Chrome DevTools、GitHub、Codex、Playwright MCPを使った制作と表示確認。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="journey">
+      <div class="container reveal">
+        <div class="section-heading">
+          <p class="section-heading__en">JOURNEY</p>
+          <h2 class="section-heading__ja">学習の歩み</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__marker">01</div>
+            <div class="timeline__content">
+              <p class="timeline__label">STEP 1</p>
+              <h3>HTML・CSSの基礎</h3>
+              <p>HTMLの基本構造とCSSの書き方を学び、見出し、文章、画像、リンクの配置を練習しました。</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__marker">02</div>
+            <div class="timeline__content">
+              <p class="timeline__label">STEP 2</p>
+              <h3>CodeJump課題の制作</h3>
+              <p>CodeJumpの課題を使い、プロフィールサイト、レシピサイト、ブランドサイトなど複数のサイトを制作しました。</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__marker">03</div>
+            <div class="timeline__content">
+              <p class="timeline__label">STEP 3</p>
+              <h3>Flexboxとレスポンシブ対応</h3>
+              <p>Flexboxを使った横並びレイアウトと、スマートフォンで見やすく表示するためのメディアクエリを学習しました。</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__marker">04</div>
+            <div class="timeline__content">
+              <p class="timeline__label">STEP 4</p>
+              <h3>JavaScriptの実装</h3>
+              <p>Todo、タイマー、カウンターなどを制作し、DOM操作、イベント処理、localStorageの使い方を学びました。</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__marker">05</div>
+            <div class="timeline__content">
+              <p class="timeline__label">STEP 5</p>
+              <h3>WordPressサイト制作</h3>
+              <p>WordPressでLuanaを制作し、店舗情報、セラピスト一覧、プロフィール、出勤情報を扱う構成を学びました。</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__marker">06</div>
+            <div class="timeline__content">
+              <p class="timeline__label">STEP 6</p>
+              <h3>CodexとPlaywright MCPでの検証</h3>
+              <p>Codexを使った改善や、Playwright MCPによるPC・スマートフォン表示の確認を経験しました。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="container reveal">
+        <div class="section-heading section-heading--center">
+          <p class="section-heading__en">WORKS</p>
+          <h2 class="section-heading__ja">制作作品</h2>
+          <p class="section-heading__text">学習の中で制作したWebサイトとJavaScriptのミニアプリです。</p>
+        </div>
+
+        <div class="filter" role="group" aria-label="作品カテゴリーの絞り込み">
+          <button class="filter__button is-active" type="button" data-filter="all">すべて</button>
+          <button class="filter__button" type="button" data-filter="html">HTML・CSS</button>
+          <button class="filter__button" type="button" data-filter="javascript">JavaScript</button>
+          <button class="filter__button" type="button" data-filter="wordpress">WordPress</button>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card" data-category="html" data-title="ジュエリーブランドサイト" data-tech="HTML / CSS" data-description="商品写真と文章を組み合わせた、シンプルなブランドサイトです。画像とテキストを左右に配置し、余白や文字のバランスを意識して制作しました。工夫した点：Flexboxを使った横並びレイアウトと、スマートフォンで縦並びになるレスポンシブ対応を実装しました。">
+            <div class="work-card__visual work-card__visual--jewelry">
+              <img src="images/works/work-jewelry.jpg" width="800" height="500" loading="lazy" alt="ジュエリーブランドサイトのスクリーンショット">
+              <span>BRAND SITE</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__category">HTML / CSS</p>
+              <h3>ジュエリーブランドサイト</h3>
+              <p>商品写真と文章を組み合わせた、シンプルなブランドサイトです。</p>
+              <button class="work-card__button" type="button">詳しく見る</button>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="html" data-title="レシピサイト" data-tech="HTML / CSS" data-description="料理写真とレシピ情報を掲載したWebページです。画像、材料、作り方を見やすく整理しました。工夫した点：画面幅に応じて画像と文章の配置が切り替わるようにし、スマートフォンでも読みやすいレイアウトにしました。">
+            <div class="work-card__visual work-card__visual--recipe">
+              <img src="images/works/work-recipe.jpg" width="800" height="500" loading="lazy" alt="レシピサイトのスクリーンショット">
+              <span>RECIPE SITE</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__category">HTML / CSS</p>
+              <h3>レシピサイト</h3>
+              <p>料理写真とレシピ情報を見やすく整理したWebページです。</p>
+              <button class="work-card__button" type="button">詳しく見る</button>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="javascript" data-title="Todoアプリ" data-tech="HTML / CSS / JavaScript / localStorage" data-description="タスクの追加、完了、削除、編集、絞り込み、件数表示、ダークモードを備えたTodoアプリです。工夫した点：localStorageを使い、ページを閉じてもタスクや設定が残るようにしました。掲載画像は制作内容をもとにした再現イメージです。">
+            <div class="work-card__visual work-card__visual--todo">
+              <img src="images/works/work-todo.jpg" width="800" height="500" loading="lazy" alt="Todoアプリの再現イメージ">
+              <span>TODO APP</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__category">HTML / CSS / JavaScript</p>
+              <h3>Todoアプリ</h3>
+              <p>追加・完了・削除・編集・絞り込みに対応したTodoアプリです。</p>
+              <button class="work-card__button" type="button">詳しく見る</button>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="javascript" data-title="タイマー・カウンター" data-tech="HTML / CSS / JavaScript" data-description="ボタン操作によるカウントと時間計測を実装したJavaScriptの学習作品です。工夫した点：開始、停止、リセットなどの操作を分かりやすくし、JavaScriptのイベント処理と数値更新を学びました。">
+            <div class="work-card__visual work-card__visual--timer">
+              <img src="images/works/work-timer.jpg" width="800" height="500" loading="lazy" alt="タイマー・カウンターのスクリーンショット">
+              <span>JS TOOLS</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__category">JavaScript</p>
+              <h3>タイマー・カウンター</h3>
+              <p>ボタン操作によるカウントと時間計測を実装した学習作品です。</p>
+              <button class="work-card__button" type="button">詳しく見る</button>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="wordpress" data-title="Luana" data-tech="WordPress / HTML / CSS / JavaScript / PHP" data-description="モバイルメンズエステを想定して制作したWordPressサイトです。店舗情報、セラピスト一覧、プロフィール、出勤情報などを掲載できる構成にしています。工夫した点：WordPressテーマ内のPHPファイルを調整し、管理画面から情報を更新できるようにしました。PCとスマートフォンの両方で見やすい表示を意識しています。">
+            <div class="work-card__visual work-card__visual--luana">
+              <img src="images/works/work-luana.jpg" width="800" height="500" loading="lazy" alt="Luanaのスクリーンショット">
+              <span>LUANA</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__category">WordPress</p>
+              <h3>Luana</h3>
+              <p>店舗情報やセラピスト情報を更新できるWordPressサイトです。</p>
+              <button class="work-card__button" type="button">詳しく見る</button>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="html" data-title="プロフィールサイト" data-tech="HTML / CSS" data-description="自己紹介とプロフィール情報を掲載した、HTML・CSSの基礎学習作品です。工夫した点：見出し、画像、文章の配置を整理し、スマートフォンでは自然な縦並びになるよう調整しました。">
+            <div class="work-card__visual work-card__visual--profile">
+              <img src="images/works/work-profile.jpg" width="800" height="500" loading="lazy" alt="プロフィールサイトのスクリーンショット">
+              <span>PROFILE</span>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__category">HTML / CSS</p>
+              <h3>プロフィールサイト</h3>
+              <p>自己紹介とプロフィール情報を掲載した基礎学習作品です。</p>
+              <button class="work-card__button" type="button">詳しく見る</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--goal" id="goal">
+      <div class="container reveal">
+        <div class="goal-card">
+          <div>
+            <p class="section-heading__en">NEXT GOAL</p>
+            <h2>次の目標</h2>
+          </div>
+          <p>
+            HTML、CSS、JavaScriptの理解を深めながら、WordPressサイトを自分で設計・制作・公開できるようになることを目指しています。
+            GitやGitHubを使った管理に慣れ、アクセシビリティとSEOも学びながら、Web制作の仕事を受注できるポートフォリオに育てていきます。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo logo--footer" href="#top">
+        <span class="logo__mark">Y</span>
+        <span class="logo__text">YUKI PORTFOLIO</span>
+      </a>
+      <p>© 2026 YUKI WEB PORTFOLIO</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="ページ上部へ戻る">↑</button>
+
+  <div class="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" type="button" aria-label="閉じる" data-modal-close>×</button>
+      <p class="modal__label">PROJECT DETAIL</p>
+      <h2 id="modal-title"></h2>
+      <p class="modal__tech"></p>
+      <p class="modal__description"></p>
+      <div class="modal__links" hidden>
+        <a class="modal__link modal__link--site" target="_blank" rel="noopener noreferrer">公開サイトを見る</a>
+        <a class="modal__link modal__link--github" target="_blank" rel="noopener noreferrer">GitHubを見る</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
